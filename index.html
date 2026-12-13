@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Samwel George O. — Statistics, Data Analysis &amp; Data Science Portfolio</title>
+  <link rel="canonical" href="https://samwel00george-collab.github.io/samwelgeorge.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Samwel George O. — Statistics, Data Analysis &amp; Data Science Portfolio" />
+  <meta property="og:description" content="Interactive data analytics, statistical modelling, and business process analysis portfolio by Samwel George O." />
+  <meta property="og:url" content="https://samwel00george-collab.github.io/samwelgeorge.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -322,6 +327,18 @@
             </a>
           </div>
 
+          <div id="contact-portfolio-card" class="p-4 rounded-xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="text-xs text-stone-600 dark:text-stone-400 font-medium">Portfolio Website</p>
+              <a href="https://samwel00george-collab.github.io/samwelgeorge.github.io/" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:underline truncate block">https://samwel00george-collab.github.io/samwelgeorge.github.io/</a>
+            </div>
+            <button id="copy-url-btn" type="button"
+              class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy</span>
+            </button>
+          </div>
+
           <div id="social-links" class="flex flex-wrap gap-2.5">
             <!-- Rendered by JS -->
           </div>
@@ -361,7 +378,7 @@
 
   <footer class="border-t border-stone-200 dark:border-stone-800 py-8 mt-6">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-600 dark:text-stone-400">
-      <p>&copy; <span id="footer-year">2026</span> <span id="footer-name">Your Name</span>. All rights reserved.</p>
+      <p>&copy; <span id="footer-year">2026</span> <span id="footer-name">Your Name</span> &middot; <a href="https://samwel00george-collab.github.io/samwelgeorge.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 dark:hover:text-white underline-offset-2 hover:underline">samwel00george-collab.github.io</a></p>
       <button id="back-to-top" type="button" class="inline-flex items-center gap-1 hover:text-stone-900 dark:hover:text-white transition-colors">
         <span>Back to top</span>
         <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
@@ -408,7 +425,7 @@
             <i data-lucide="layout-dashboard" class="w-3.5 h-3.5" aria-hidden="true"></i>
             <span>Project 01 &middot; Financial Analysis</span>
           </div>
-          <h2 id="dashboard-modal-title" class="text-xl sm:text-2xl font-bold tracking-tight text-stone-900 dark:text-white">Financial Project</h2>
+          <h2 id="dashboard-modal-title" class="text-xl sm:text-2xl font-bold tracking-tight text-stone-900 dark:text-white">Corporate Financial &amp; Departmental Performance Dashboard (2025&ndash;2026)</h2>
           <p class="text-xs sm:text-sm text-stone-600 dark:text-stone-400 mt-1">Click any of the 6 visualizations below to inspect its dedicated source sheet, exact figures, and share breakdown from <code class="text-xs px-1.5 py-0.5 rounded bg-stone-200/70 dark:bg-stone-800">financial_transactions_dataset.xlsx</code>.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2 shrink-0">
@@ -423,20 +440,37 @@
           </button>
         </div>
       </div>
-            <!-- Project Purpose, Insights & Problems Solved -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-accent">Purpose of the Project</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">Consolidate 357 multi-department financial transactions (2025&ndash;2026) into a verifiable executive dashboard tracking income, profit, payment-method efficiency, and budget allocation across 11 transaction types.</p>
+            <!-- Project Overview, Data Model, Key Analytical Findings & Audit Observations -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent">Project Overview</p>
+          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">An end-to-end financial analytics project that transforms granular multi-channel corporate ledger transactions into an executive performance dashboard. Analyzing $2,808,320.79 in total income and $1,818,950.19 in net profit across 2025 and 2026, this project evaluates departmental profitability, budget allocation, quarterly margin trends, account structures, and payment channel efficiency.</p>
+          <p class="text-xs font-semibold uppercase tracking-wider text-stone-600 dark:text-stone-400 pt-2">Data Model &amp; Architecture</p>
+          <ul class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-4">
+            <li><span class="font-semibold">Fact Granularity:</span> Transaction level (Transaction ID), capturing 12 attributes across financial, operational, customer, and payment dimensions.</li>
+            <li><span class="font-semibold">Aggregated Views:</span> Multi-dimensional pivot summaries slicing income, net profit, average transaction profit, and budget totals by Department, Quarter, Payment Method, Account Type, and Transaction Type.</li>
+          </ul>
         </div>
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Key Insights</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">IT (517,336) and Sales (452,447) lead department income; Corporate Credit (461,142) and Qtr3 (663,265) drive peak profits; Mobile Money (4,885) yields the highest average profit per transaction.</p>
+        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Key Analytical Findings</p>
+          <ul class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-4">
+            <li><span class="font-semibold">Departmental Performance:</span> IT ($517,335.61; 18.42%) and Sales ($452,447.48; 16.11%) lead top-line income generation, while Sales achieves the highest average transaction profit ($6,854.13) vs. Marketing ($2,151.95).</li>
+            <li><span class="font-semibold">Quarterly Profit Seasonality:</span> Net profit peaks in Q3 ($663,265.18; 36.46%), followed by Q1 ($448,044.10; 24.63%), Q4 ($375,008.21; 20.61%), and Q2 ($332,632.70; 18.29%).</li>
+            <li><span class="font-semibold">Payment Channel Efficiency:</span> Mobile Money ($4,885.00 avg.) and Bank Transfers ($4,528.90 avg.) generate the strongest margins vs. Credit Card ($1,946.89 avg.).</li>
+            <li><span class="font-semibold">Account Structure:</span> Corporate Credit drives $461,142.16 (25.35%) of net profit, followed by Business Line of Credit ($361,039.73) and Merchant Accounts ($356,835.26).</li>
+            <li><span class="font-semibold">Budget Allocation:</span> Cumulative budgets total $28,474,811, led by Product Sales ($6.04M), Service Revenue ($4.87M), and Subscriptions ($3.33M).</li>
+          </ul>
         </div>
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Problems Solved</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">Eliminated manual spreadsheet cross-checking by flagging 2 duplicate IDs (TXN-10011, TXN-10101), standardizing 11 mixed-case department variants into 8 clean departments, and linking every chart to its source sheet.</p>
-        </div>
+      </div>
+
+      <div class="p-4 rounded-2xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/70 dark:bg-amber-950/30 mb-6 space-y-1.5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">Data Quality &amp; Audit Observations (Flagged for ETL Remediation)</p>
+        <ol class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-decimal pl-4">
+          <li><span class="font-semibold">Primary Key Duplication:</span> Duplicate Transaction ID entries appear in the raw ledger (TXN-10011 and TXN-10101), requiring deduplication or composite key constraints in the data pipeline.</li>
+          <li><span class="font-semibold">Inconsistent String Casing:</span> Department labels contain mixed capitalization (sales, hr, it, finance, r&amp;d, marketing), requiring normalization (PROPER() / UPPER()) to prevent fragmented groupings.</li>
+          <li><span class="font-semibold">Zero-Expense / Zero-Profit Anomalies:</span> Certain outflow transactions (e.g., TXN-10061 Equipment Purchase, TXN-10181 Payroll, TXN-10421 Payroll) record a Transaction Amount with $0 Expenses and $0 Profit, indicating missing expense-mapping rules.</li>
+          <li><span class="font-semibold">Summary Aggregation Scope &amp; Typos:</span> The filtered raw extract reflects a subset total ($1,189,100.44 profit) vs. the full master dataset in pivot summaries ($1,818,950.19 profit), and the quarterly chart header (Quaterly Sum of Prifts) contains minor spelling errors to standardize.</li>
+        </ol>
       </div>
 
 <!-- Raw Excel Data Viewer (hidden by default) -->
@@ -644,7 +678,7 @@
             <i data-lucide="activity" class="w-3.5 h-3.5" aria-hidden="true"></i>
             <span>Project 02 &middot; Healthcare Analytics</span>
           </div>
-          <h2 id="hospital-modal-title" class="text-xl sm:text-2xl font-bold tracking-tight text-stone-900 dark:text-white">Hospital Project</h2>
+          <h2 id="hospital-modal-title" class="text-xl sm:text-2xl font-bold tracking-tight text-stone-900 dark:text-white">Healthcare Revenue &amp; Patient Operations Dashboard (2025&ndash;2026)</h2>
           <p class="text-xs sm:text-sm text-stone-600 dark:text-stone-400 mt-1">Click any of the 5 visualizations below to inspect its Pivot source table, exact billing figures, and share breakdown from <code class="text-xs px-1.5 py-0.5 rounded bg-stone-200/70 dark:bg-stone-800">hospital_patient_records_dataset.xlsx</code>.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2 shrink-0">
@@ -660,20 +694,35 @@
         </div>
       </div>
 
-      <!-- Project Purpose, Insights & Problems Solved -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-accent">Purpose of the Project</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">Analyze 475 inpatient and outpatient hospital records (2025&ndash;2026) totaling 6,577,040.48 in billing across 7 departments, 12 physicians, 8 blood groups, and 4 quarters for resource planning.</p>
+      <!-- Project Overview, Key Analytical Findings, Data Model & Audit Observations -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent">Project Overview</p>
+          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">An end-to-end healthcare analytics project that transforms granular Electronic Health Record (EHR) transactional logs into an executive summary dashboard. Analyzing $6,577,040.48 in total hospital billing across 2025 and 2026, this project evaluates revenue drivers, departmental performance, physician workloads, demographic distributions, and seasonal billing trends.</p>
+          <p class="text-xs font-semibold uppercase tracking-wider text-stone-600 dark:text-stone-400 pt-2">Data Model &amp; Architecture</p>
+          <ul class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-4">
+            <li><span class="font-semibold">Fact Granularity:</span> Patient encounter level (Patient ID), capturing 12 attributes across demographic, clinical, operational, and financial dimensions.</li>
+            <li><span class="font-semibold">Aggregated Views:</span> Multi-dimensional pivot summaries slicing billing totals by Hospital Department, Doctor Assigned, Quarter, Blood Group, and Gender.</li>
+          </ul>
         </div>
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Key Insights</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">Oncology leads billing (1,965,087 &mdash; 29.9% of total) despite General Medicine having the most patients (84); Qtr2 peaks at 1,932,813; average length of stay is 29.9 days (median 10 days).</p>
+        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Key Analytical Findings</p>
+          <ul class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-disc pl-4">
+            <li><span class="font-semibold">Departmental Revenue:</span> Oncology ($1,965,087.31) and Cardiology ($1,114,022.54) account for 46.82% of total hospital revenue, whereas Pediatrics represents the lowest share at 5.97% ($392,396.80).</li>
+            <li><span class="font-semibold">Seasonality:</span> Billing peaks in Q2 ($1,932,813.04; 29.39%) and dips in Q1 ($1,397,420.56; 21.25%).</li>
+            <li><span class="font-semibold">Physician Distribution:</span> Balanced across 12 attending physicians, led by Dr. Robert Miller ($667,851.99) and Dr. Daniel Brooks ($650,400.64).</li>
+            <li><span class="font-semibold">Patient Demographics:</span> Male patients account for 54.40% ($3.58M) vs. 45.60% ($3.00M) for female patients; positive blood groups (A+, O+, B+) represent 74.33% of total revenue.</li>
+          </ul>
         </div>
-        <div class="p-4 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 shadow-sm space-y-1.5">
-          <p class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">Problems Solved</p>
-          <p class="text-xs text-stone-700 dark:text-stone-300 leading-relaxed">Replaced fragmented billing logs with a single verifiable dashboard&mdash;surfacing high-cost specialty demand (Oncology &amp; Cardiology = 46.8%), physician workload balance (31&ndash;46 patients), and searchable patient records.</p>
-        </div>
+      </div>
+
+      <div class="p-4 rounded-2xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/70 dark:bg-amber-950/30 mb-6 space-y-1.5">
+        <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 dark:text-amber-400">Data Quality &amp; Audit Observations (Flagged for ETL Remediation)</p>
+        <ol class="text-xs text-stone-700 dark:text-stone-300 space-y-1 list-decimal pl-4">
+          <li><span class="font-semibold">Date Sequence Anomalies:</span> Certain records contain Discharge Date values preceding Admission Date (e.g., PAT-10017, PAT-10018), which must be cleaned before calculating Length-of-Stay (LOS) metrics.</li>
+          <li><span class="font-semibold">Clinical Validation Gaps:</span> Unvalidated condition-to-treatment pairings exist in the raw log (e.g., non-surgical diagnoses mapped to surgical procedures), requiring ICD-10/CPT cross-validation rules.</li>
+          <li><span class="font-semibold">Schema Standardization:</span> Corrected minor header typos (e.g., Hospital Dipatment &rarr; Hospital Department) for reporting consistency.</li>
+        </ol>
       </div>
 
       <!-- Raw Excel Data Viewer (hidden by default) -->
@@ -1334,6 +1383,7 @@
 
     function renderSocials() {
       const links = [
+        { label: 'GitHub', icon: 'github', target: 'https://github.com/samwel00george-collab', ext: true },
         { label: 'WorldQuant Credly', icon: 'award', target: 'https://www.credly.com/badges/4b668b6b-56e5-4ff7-b177-2ea45aab8432', ext: true },
         { label: 'Cisco Cybersecurity', icon: 'shield-check', target: 'https://www.credly.com/earner/earned/badge/aabea49d-9408-4c92-9795-6b9d1227f844', ext: true },
         { label: 'Coursera Certificate', icon: 'file-check', target: 'https://coursera.org/share/4c88a7d04ee20fc6464c0b18c88f2bea', ext: true }
@@ -1669,6 +1719,15 @@
       renderSkills();
       renderExperience();
       showToast('Portfolio reset to defaults.');
+    });
+
+    document.getElementById('copy-url-btn').addEventListener('click', () => {
+      const url = 'https://samwel00george-collab.github.io/samwelgeorge.github.io/';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => showToast('Portfolio link copied to clipboard.')).catch(() => fallbackCopy(url));
+      } else {
+        fallbackCopy(url);
+      }
     });
 
     document.getElementById('copy-email-btn').addEventListener('click', () => {
